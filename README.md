@@ -3,7 +3,7 @@
 <h3 align="center">🚀 B.Tech CSE (AI & ML) Student | Full Stack Developer </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=28&duration=3500&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+My+GitHub!;Full+Stack+Web+Developer;AI+%2F+ML+Enthusiast;Open+Source+Learner;Competitive+Programmer" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=28&duration=3500&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+My+GitHub!;Full+Stack+Web+Developer;AI+%2F+ML+Enthusiast;Open+Source+Learner;" />
 </p>
 
 ---
