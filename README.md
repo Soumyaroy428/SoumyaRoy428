@@ -30,7 +30,7 @@
 
 <p align="left">
 
-<a href="https://soumyaroy.xyz">
+<a href="[https://soumyaroy.xyz](https://www.soumyaroyportfolio.xyz/)">
 <img src="https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge&logo=google-chrome"/>
 </a>
 
